@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+</head>
+<body>
+    <h2>Prediction:</h2>
+    {% if prediction == 1 %}
+        <p>✅ The patient has a risk of heart disease.</p>
+    {% else %}
+        <p>❌ The patient is not at risk of heart disease.</p>
+    {% endif %}
+
+    <br><br>
+    <a href="/">Go Back</a>
+</body>
+</html>
